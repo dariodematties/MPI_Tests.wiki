@@ -10,9 +10,9 @@ made on this code.
 
 # Tests performed by Sivio Rizzi on KNL 7210 nodes @ JLSE (jlse.anl.gov)
 
-[Sep 25, 2017](Tests-performed-on-KNL-7210-nodes)
+[Results with GNU compiler and default optimizations (Sep 25, 2017)](Tests-performed-on-KNL-7210-nodes)
 
-[Sep 25, 2017](Tests-performed-on-KNL-7210-nodes1)
+[Results with Intel compiler and default optimizations (Sep 25, 2017)](Tests-performed-on-KNL-7210-nodes1)
 
-[Sep 25, 2017](Tests-performed-on-KNL-7210-nodes2)
+[Results with Intel compiler -O3 and -xmic-avx512 (Sep 25, 2017)](Tests-performed-on-KNL-7210-nodes2)
 
