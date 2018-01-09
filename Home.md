@@ -22,6 +22,8 @@ made on this code.
 
 [Results with GNU compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes)
 
+[[/images/Fig1.png|ALT TEXT]]
+
 [Results with Intel compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes_I)
 
 [Results with GNU compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes1)
