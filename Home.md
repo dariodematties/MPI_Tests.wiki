@@ -24,13 +24,23 @@ made on this code.
 
 [[/images/Fig1.png|ALT TEXT]]
 
+[[/images/Fig2.png|ALT TEXT]]
+
 [Results with Intel compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes_I)
 
 [Results with GNU compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes1)
 
+[[/images/Fig3.png|ALT TEXT]]
+
+[[/images/Fig4.png|ALT TEXT]]
+
 [Results with Intel compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes_I1)
 
 [Results with GNU compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes2)
+
+[[/images/Fig5.png|ALT TEXT]]
+
+[[/images/Fig6.png|ALT TEXT]]
 
 [Results with Intel compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes_I2)
 
