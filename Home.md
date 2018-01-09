@@ -48,4 +48,8 @@ made on this code.
 
 [Results with GNU compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes3)
 
+[[/images/Fig7.png|ALT TEXT]]
+
+[[/images/Fig8.png|ALT TEXT]]
+
 [Results with Intel compiler and -O3 optimization (Jan 9, 2018)](Tests-performed-on-Cooley-nodes_I3)
